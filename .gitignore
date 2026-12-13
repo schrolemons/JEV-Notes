@@ -1,0 +1,17 @@
+~$*
+*.tmp
+*.bak
+.env
+.env.*
+*.key
+*.pem
+*.safetensors
+*.pt
+*.bin
+.venv/
+__pycache__/
+.cache/
+new-*.json
+trace-new.json
+Thumbs.db
+.DS_Store

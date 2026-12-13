@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 622" width="1200" height="622" role="img" aria-labelledby="t d"><title id="t">vLLM-Jev的一次四选一推理</title><desc id="d">以Linux原生vLLM上的ZefanCai/Open-Jev-2B为例。上排为决策路径，下排展示可选调度器的工作位置。</desc><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#526d83"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<text x="36" y="48" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="31" font-weight="700" fill="#19394b">vLLM-Jev的一次四选一推理</text>
+<text x="37" y="82" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="18" font-weight="400" fill="#486274">以Linux原生vLLM上的ZefanCai/Open-Jev-2B为例。上排为决策路径，下排展示可选调度器的工作位置。</text>
+<rect x="30" y="125" width="250" height="152" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="49" y="159" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">组装候选分支</text>
+<text x="49" y="190" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">同一份状态、同一道题</text>
+<text x="49" y="215" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">四个候选各形成一条输入</text>
+<text x="49" y="240" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">适配器并发提交四行</text>
+<rect x="323" y="125" width="250" height="152" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="342" y="159" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">引擎选择执行批次</text>
+<text x="342" y="190" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">将可执行的行装入一批</text>
+<text x="342" y="215" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">查询同命名空间前缀</text>
+<text x="342" y="240" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">复用可用的完整缓存状态</text>
+<rect x="616" y="125" width="250" height="152" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="635" y="159" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">模型前向与读出</text>
+<text x="635" y="190" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">预填充各行剩余文本</text>
+<text x="635" y="215" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">读取每行末位置标量</text>
+<text x="635" y="240" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">返回四个候选分数</text>
+<rect x="909" y="125" width="260" height="152" rx="12" fill="#eaf5f0" stroke="#81b19a" stroke-width="1.5"/>
+<text x="928" y="159" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#246449">组合本题结果</text>
+<text x="928" y="190" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">按温度缩放、softmax</text>
+<text x="928" y="215" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">恢复选项名与概率</text>
+<text x="928" y="240" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">将本题结果交给业务代码</text>
+<path d="M 280 199 h 35" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 573 199 h 35" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 866 199 h 35" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 448 277 V 312 H 302 V 357" stroke="#526d83" stroke-width="2.2" fill="none" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="56" y="364" width="494" height="150" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="75" y="398" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">原生调度器（对照）</text>
+<text x="75" y="429" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">分支持有匹配前缀时，仍需检查混合状态是否就绪。</text>
+<text x="75" y="454" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">若消费分支依赖本轮还在产生的状态，</text>
+<text x="75" y="479" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">原有停止逻辑可能使本轮留出空位。</text>
+<rect x="639" y="364" width="508" height="150" rx="12" fill="#fcf4e7" stroke="#cfac71" stroke-width="1.5"/>
+<text x="658" y="398" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#805420">RadixFlow（实验，可选）</text>
+<text x="658" y="429" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">限制入队等待；遇到已确认的本轮依赖，暂缓该分支。</text>
+<text x="658" y="454" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">继续扫描后方就绪分支，交给原生执行器。</text>
+<text x="658" y="479" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">待生产分支完成，再复查依赖与缓存状态。</text>
+<path d="M 550 438 H 631" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<text x="565" y="418" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#567480">可替换</text>
+<text x="40" y="566" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="19" font-weight="400" fill="#254355">其他模型可以使用不同读出方式。这里画出的四个候选标量属于ZefanCai适配器。</text>
+<text x="40" y="598" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" font-weight="400" fill="#567480">依据mode-io的服务端、模型适配器与RadixFlow工程文档绘制。</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" width="1120" height="600" role="img" aria-labelledby="t d">
+<title id="t">Verdict 2.0的一次编码与两种概率</title><desc id="d">一条序列把题目、选项标记和状态交给双向编码器。各候选标记产生选项分布，独立正确率头由分布特征估计首选答对的概率。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1,1 L9,5 L1,9 z" fill="#466177"/></marker></defs>
+<rect x="1" y="1" width="1118" height="598" rx="18" fill="#fbfbf7" stroke="#d3dcd9"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="58" font-size="32" font-weight="700" fill="#10392f">Verdict 2.0怎样分别估计选项分布和答对概率</text>
+<text x="40" y="89" font-size="19" font-weight="400" fill="#314b56">图示为一条问题的推理路径。训练时使用不同目标分别学习两种输出。</text>
+<rect x="40" y="135" width="279" height="120" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="57" y="167" font-size="22" font-weight="700" fill="#173642">拼接一条序列</text>
+<text x="57" y="196" font-size="17" font-weight="400" fill="#314b56">题型、问题、各候选、状态</text>
+<text x="57" y="223" font-size="17" font-weight="400" fill="#314b56">每个候选前放一个[MASK]</text>
+<rect x="365" y="135" width="321" height="120" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="382" y="167" font-size="22" font-weight="700" fill="#173642">双向ModernBERT</text>
+<text x="382" y="196" font-size="17" font-weight="400" fill="#314b56">一起读取证据和候选文本</text>
+<text x="382" y="223" font-size="17" font-weight="400" fill="#314b56">最后一层表示加上题型嵌入</text>
+<rect x="734" y="135" width="347" height="120" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="751" y="167" font-size="22" font-weight="700" fill="#173642">共享候选打分器</text>
+<text x="751" y="196" font-size="17" font-weight="400" fill="#314b56">抽取各个[MASK]位置的向量</text>
+<text x="751" y="223" font-size="17" font-weight="400" fill="#314b56">同一个小网络逐候选输出分数</text>
+<path d="M321 194 H361" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M688 194 H730" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="40" y="332" width="279" height="142" rx="12" fill="#e8f4ef" stroke="#83b9a1" stroke-width="1.3"/>
+<text x="57" y="364" font-size="22" font-weight="700" fill="#124f44">候选分布</text>
+<text x="57" y="393" font-size="17" font-weight="400" fill="#314b56">按题型和候选数校温度</text>
+<text x="57" y="420" font-size="17" font-weight="400" fill="#314b56">在有效候选内归一化</text>
+<text x="57" y="447" font-size="17" font-weight="400" fill="#314b56">得到每个候选的概率</text>
+<rect x="365" y="332" width="321" height="142" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="382" y="364" font-size="22" font-weight="700" fill="#173642">提取分布特征</text>
+<text x="382" y="393" font-size="17" font-weight="400" fill="#314b56">最高概率、第一二名差、熵、</text>
+<text x="382" y="420" font-size="17" font-weight="400" fill="#314b56">候选数倒数、三维题型编码</text>
+<text x="382" y="447" font-size="17" font-weight="400" fill="#314b56">共七个数值</text>
+<rect x="734" y="332" width="347" height="142" rx="12" fill="#e8f4ef" stroke="#83b9a1" stroke-width="1.3"/>
+<text x="751" y="364" font-size="22" font-weight="700" fill="#124f44">首选答对的概率</text>
+<text x="751" y="393" font-size="17" font-weight="400" fill="#314b56">小网络读取七个特征</text>
+<text x="751" y="420" font-size="17" font-weight="400" fill="#314b56">估计首选与参考标签一致的概率</text>
+<text x="751" y="447" font-size="17" font-weight="400" fill="#314b56">可用于设置人工复核门限</text>
+<path d="M911 257 V293 H176 V328" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M321 398 H361" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M688 398 H730" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="40" y="535" font-size="19" font-weight="400" fill="#314b56">候选分布描述“各选项获得多少支持”；正确率头回答“排名第一的选项有多大把握答对”。</text>
+<text x="40" y="573" font-size="16" font-weight="400" fill="#65747a">依据Verdict 2.0的输入构造、模型定义和校准代码绘制。</text>
+</g></svg>

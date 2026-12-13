@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 685" width="1200" height="685" role="img" aria-labelledby="t d"><title id="t">两种候选读出与一种分支执行方式</title><desc id="d">同一份工单分别问受理部门和紧急度。前两行解释模型怎样给选项打分，末行解释执行器怎样复用共同输入。</desc><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#526d83"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<text x="36" y="48" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="31" font-weight="700" fill="#19394b">两种候选读出与一种分支执行方式</text>
+<text x="37" y="82" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="18" font-weight="400" fill="#486274">同一份工单分别问受理部门和紧急度。前两行解释模型怎样给选项打分，末行解释执行器怎样复用共同输入。</text>
+<text x="35" y="160" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="25" font-weight="400" fill="#254355">Laya</text>
+<text x="35" y="192" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#476575">英文编码器</text>
+<rect x="176" y="115" width="263" height="127" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="195" y="149" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">输入布局</text>
+<text x="195" y="180" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">每题构建一行</text>
+<text x="195" y="205" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">每个候选留一个[MASK]标记</text>
+<rect x="476" y="115" width="305" height="127" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="495" y="149" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">双向编码＋两层任务头</text>
+<text x="495" y="180" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">候选标记吸收上下文</text>
+<text x="495" y="205" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">共享打分器逐标记读一个标量</text>
+<rect x="819" y="115" width="350" height="127" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="838" y="149" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">部门与紧急度分别归一化</text>
+<text x="838" y="180" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">另有行动头，可预测</text>
+<text x="838" y="205" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">自动执行或升级处理</text>
+<path d="M 439 175 h 29" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 781 175 h 30" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<text x="35" y="342" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="25" font-weight="400" fill="#254355">Kev-4B</text>
+<text x="35" y="374" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#476575">混合解码器</text>
+<rect x="176" y="297" width="263" height="127" rx="12" fill="#eaf5f0" stroke="#81b19a" stroke-width="1.5"/>
+<text x="195" y="331" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#246449">输入布局</text>
+<text x="195" y="362" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">每题一行，共享状态前缀</text>
+<text x="195" y="387" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">候选末尾各有一个&lt;/opt&gt;</text>
+<rect x="476" y="297" width="305" height="127" rx="12" fill="#eaf5f0" stroke="#81b19a" stroke-width="1.5"/>
+<text x="495" y="331" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#246449">LoRA适配主干＋指针头</text>
+<text x="495" y="362" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">&lt;decide&gt;位置提供查询</text>
+<text x="495" y="387" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">各&lt;/opt&gt;位置提供候选向量</text>
+<rect x="819" y="297" width="350" height="127" rx="12" fill="#eaf5f0" stroke="#81b19a" stroke-width="1.5"/>
+<text x="838" y="331" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#246449">在本题候选中分配概率</text>
+<text x="838" y="362" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">共享文本主干产生表示</text>
+<text x="838" y="387" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">部署时可复用工单前缀</text>
+<path d="M 439 357 h 29" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 781 357 h 30" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<text x="35" y="524" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="25" font-weight="400" fill="#254355">Flide</text>
+<text x="35" y="556" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#476575">推理引擎</text>
+<rect x="176" y="479" width="263" height="127" rx="12" fill="#fcf4e7" stroke="#cfac71" stroke-width="1.5"/>
+<text x="195" y="513" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#805420">输入布局</text>
+<text x="195" y="544" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">模型适配器指定共享前缀</text>
+<text x="195" y="569" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">及每条分支的后缀、读出位置</text>
+<rect x="476" y="479" width="305" height="127" rx="12" fill="#fcf4e7" stroke="#cfac71" stroke-width="1.5"/>
+<text x="495" y="513" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#805420">前缀计算一次，再分叉</text>
+<text x="495" y="544" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">每个后缀继承所需状态</text>
+<text x="495" y="569" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">支持的模型用自身打分头读出</text>
+<rect x="819" y="479" width="350" height="127" rx="12" fill="#fcf4e7" stroke="#cfac71" stroke-width="1.5"/>
+<text x="838" y="513" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#805420">还原该模型原本的决定</text>
+<text x="838" y="544" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">可比较分叉与单题独跑</text>
+<text x="838" y="569" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">的答案和概率差异</text>
+<path d="M 439 539 h 29" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 781 539 h 30" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<text x="36" y="652" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#556c80">图中Laya限定英文编码器检查点，Kev限定4B模型，Flide描述受支持的分支式模型。</text>
+</svg>

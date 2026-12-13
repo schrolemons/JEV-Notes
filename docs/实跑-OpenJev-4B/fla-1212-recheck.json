@@ -1,0 +1,125 @@
+{
+  "recorded_utc": "2026-12-12T07:10:38.701851+00:00",
+  "source_revision": "0a651ed670ce38ff9908285b4396d3b8d5eabe29",
+  "weights": "shenjunhao/OpenJev-4B@c02e46226549a64cc814716ad3b8e658ed977330",
+  "manifest_sha256": "79f443bcb68bafca280ecf9be42b57cabb209b59a5cb404540c5e7f9d2574f83",
+  "weight_hashes_checked_this_run": true,
+  "artifact_manifest_weights": {
+    "backbone/model-00001-of-00003.safetensors": {
+      "sha256": "104b0319e4056baf4f98142ba96c700d74192c5fe75d760a42591cc978edfe79",
+      "bytes": 3991295368
+    },
+    "backbone/model-00002-of-00003.safetensors": {
+      "sha256": "dbc8fabeb0e3e8de46cc27f39e02cb2ed17748a54854ec31ca72dd7fa40d5a1e",
+      "bytes": 3979828128
+    },
+    "backbone/model-00003-of-00003.safetensors": {
+      "sha256": "03f15fc4f5773f2ca6bcd863d968ae2db0c002b206dd357d2edfa2e68a4e8289",
+      "bytes": 440425856
+    },
+    "decision_head.safetensors": {
+      "sha256": "38a7d7383c61c835b04a54d41395bdabdeec0dc5bc135370ac1a6fe5560443d7",
+      "bytes": 37809208
+    }
+  },
+  "calibration_json": {
+    "temperature": 1.0,
+    "fitted": false
+  },
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.29708-SP0",
+  "torch": "2.10.0+cu130",
+  "cuda_build": "13.0",
+  "transformers": "5.12.1",
+  "accelerate": "1.16.0",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "total_gpu_MiB": 8188,
+  "free_gpu_MiB_before_loading": 7106,
+  "resident_decoder_layers": 8,
+  "total_decoder_layers": 32,
+  "placement": "accelerate disk-to-GPU offload; embedding offloaded; no weight quantization",
+  "backbone_dtype": "bfloat16",
+  "head_dtype": "torch.float32",
+  "delta_kernel": "fla",
+  "branch_microbatch_size": 3,
+  "load_seconds_after_manifest_check": 3.0611847000036505,
+  "synchronized_predict_seconds": 22.28200310000102,
+  "peak_pytorch_GPU_allocated_MiB": 2963.4,
+  "input": {
+    "state": "The customer made one card purchase at a familiar merchant. Their bank statement has two posted charges for the same amount and order number.",
+    "questions": {
+      "route": {
+        "type": "choice",
+        "instructions": "Which team should investigate?",
+        "criteria": {
+          "duplicate_payment": "One purchase appears as two charges.",
+          "unrecognized_payment": "The customer does not recognize the merchant or purchase.",
+          "card_delivery": "A physical card has not arrived."
+        }
+      },
+      "merchant_recognized": {
+        "type": "noul",
+        "instructions": "Does the customer recognize the merchant?"
+      },
+      "duplicate_evidence": {
+        "type": "score",
+        "instructions": "How strong is the evidence that the posted charges represent a duplicated payment?",
+        "criteria": [
+          "No evidence of a duplicate payment.",
+          "Possible duplicate without corroborating identifiers.",
+          "Two posted charges match the amount and order number for one purchase."
+        ]
+      }
+    }
+  },
+  "output": {
+    "model": "openjev-79f443bcb68bafca",
+    "answers": {
+      "route": {
+        "type": "choice",
+        "probabilities": {
+          "duplicate_payment": 0.9998427033424377,
+          "unrecognized_payment": 8.870592137100175e-05,
+          "card_delivery": 6.865928298793733e-05
+        },
+        "confidence": 0.9985043685838154,
+        "choice": "duplicate_payment"
+      },
+      "merchant_recognized": {
+        "type": "noul",
+        "noul": 0.9677357077598572
+      },
+      "duplicate_evidence": {
+        "type": "score",
+        "probabilities": {
+          "0": 0.03572005778551102,
+          "1": 0.3211544156074524,
+          "2": 0.643125593662262
+        },
+        "confidence": 0.3012238501016411,
+        "score": 1.6074056029319763,
+        "legend": {
+          "0": "No evidence of a duplicate payment.",
+          "1": "Possible duplicate without corroborating identifiers.",
+          "2": "Two posted charges match the amount and order number for one purchase."
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 233,
+      "output_tokens": 0,
+      "expanded_input_tokens": 525,
+      "executed_input_tokens": 545,
+      "reused_prefix_tokens": 0
+    },
+    "runtime": {
+      "execution": "expanded",
+      "cache_hit": false,
+      "prefix_reuse": false,
+      "state_prefills": 0,
+      "seconds": 22.278700899994874
+    }
+  },
+  "resolved_chunk_delta_function": "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+  "fla_core": "0.5.2"
+}

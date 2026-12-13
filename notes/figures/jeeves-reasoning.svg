@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" width="1120" height="600" role="img" aria-labelledby="t d">
+<title id="t">Jeeves v2的两条推理路径</title><desc id="d">开启置信门限时，先用指针头直接评分。低于门限，同一个模型生成推理链，再用指针头重评。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1,1 L9,5 L1,9 z" fill="#466177"/></marker></defs>
+<rect x="1" y="1" width="1118" height="598" rx="18" fill="#fbfbf7" stroke="#d3dcd9"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="58" font-size="32" font-weight="700" fill="#10392f">Jeeves v2如何决定要不要多想一步</text>
+<text x="40" y="89" font-size="19" font-weight="400" fill="#314b56">图示为启用免思考门限的推理配置。每个问题分别产生自己的候选分布。</text>
+<rect x="40" y="135" width="281" height="123" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="57" y="167" font-size="22" font-weight="700" fill="#173642">状态与当前问题</text>
+<text x="57" y="196" font-size="17" font-weight="400" fill="#314b56">每个候选有起止标记</text>
+<text x="57" y="223" font-size="17" font-weight="400" fill="#314b56">同组可预填充公共前缀</text>
+<rect x="372" y="135" width="334" height="123" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="389" y="167" font-size="22" font-weight="700" fill="#173642">Qwen3.5-9B与指针头</text>
+<text x="389" y="196" font-size="17" font-weight="400" fill="#314b56">决策位形成查询，候选末位形成键</text>
+<text x="389" y="223" font-size="17" font-weight="400" fill="#314b56">按点积打分，经过温度缩放</text>
+<rect x="757" y="135" width="322" height="123" rx="12" fill="#e8f4ef" stroke="#83b9a1" stroke-width="1.3"/>
+<text x="774" y="167" font-size="22" font-weight="700" fill="#124f44">比较最高候选概率</text>
+<text x="774" y="196" font-size="17" font-weight="400" fill="#314b56">达到门限时采用直接分布</text>
+<text x="774" y="223" font-size="17" font-weight="400" fill="#314b56">低于门限时进入推理分支</text>
+<path d="M323 195 H368" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M708 195 H753" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="40" y="335" width="281" height="135" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="57" y="367" font-size="22" font-weight="700" fill="#173642">同一模型生成推理链</text>
+<text x="57" y="396" font-size="17" font-weight="400" fill="#314b56">可用扩散草拟器提出词元块</text>
+<text x="57" y="423" font-size="17" font-weight="400" fill="#314b56">主模型验证，受长度预算约束</text>
+<rect x="372" y="335" width="334" height="135" rx="12" fill="#ffffff" stroke="#b7c6ca" stroke-width="1.3"/>
+<text x="389" y="367" font-size="22" font-weight="700" fill="#173642">重放问题与候选，再次评分</text>
+<text x="389" y="396" font-size="17" font-weight="400" fill="#314b56">推理结束后追加问题和候选</text>
+<text x="389" y="423" font-size="17" font-weight="400" fill="#314b56">同一指针头读出，用推理后温度</text>
+<rect x="757" y="335" width="322" height="135" rx="12" fill="#e8f4ef" stroke="#83b9a1" stroke-width="1.3"/>
+<text x="774" y="367" font-size="22" font-weight="700" fill="#124f44">结构化答案</text>
+<text x="774" y="396" font-size="17" font-weight="400" fill="#314b56">采用当前路径的候选分布</text>
+<text x="774" y="423" font-size="17" font-weight="400" fill="#314b56">按题型返回选项、是的概率、</text>
+<text x="774" y="450" font-size="17" font-weight="400" fill="#314b56">或有序等级的期望</text>
+<path d="M833 259 V290 H179 V331" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="424" y="283" font-size="15" font-weight="700" fill="#426556">低于门限</text>
+<path d="M987 260 V331" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="997" y="301" font-size="15" font-weight="700" fill="#426556">达标</text>
+<path d="M323 400 H368" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M708 400 H753" fill="none" stroke="#466177" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="40" y="536" font-size="19" font-weight="400" fill="#314b56">两条路径共用主模型和指针头。草拟器加速推理链的生成，最终选项仍由指针头打分。</text>
+<text x="40" y="573" font-size="16" font-weight="400" fill="#65747a">依据PostHog公开的指针头、批量引擎与v2模型卡绘制。</text>
+</g></svg>

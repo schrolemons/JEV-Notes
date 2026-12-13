@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 625" width="1200" height="625" role="img" aria-labelledby="t d"><title id="t">OpenJev-4B的两阶段后训练</title><desc id="d">上排为监督微调，下排为依据动作反馈更新概率的REINFORCE-Analysis。</desc><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#526d83"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<text x="36" y="48" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="31" font-weight="700" fill="#19394b">OpenJev-4B的两阶段后训练</text>
+<text x="37" y="82" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="18" font-weight="400" fill="#486274">上排为监督微调，下排为依据动作反馈更新概率的REINFORCE-Analysis。</text>
+<rect x="35" y="116" width="318" height="132" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="54" y="150" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">监督数据</text>
+<text x="54" y="181" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">100,345条决策上下文</text>
+<text x="54" y="206" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">每题给出一个答案或目标分布</text>
+<text x="54" y="231" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">硬标签占多数</text>
+<rect x="432" y="116" width="318" height="132" rx="12" fill="#edf5fa" stroke="#9bb9cb" stroke-width="1.5"/>
+<text x="451" y="150" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#254f68">监督微调（SFT）</text>
+<text x="451" y="181" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">主干与决策头一起更新</text>
+<text x="451" y="206" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">对候选分布计算交叉熵</text>
+<text x="451" y="231" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">全局每批1,024题</text>
+<rect x="829" y="116" width="335" height="132" rx="12" fill="#eaf5f0" stroke="#81b19a" stroke-width="1.5"/>
+<text x="848" y="150" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#246449">SFT检查点</text>
+<text x="848" y="181" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">作为第二阶段初始模型</text>
+<text x="848" y="206" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">另保留冻结的参考分布</text>
+<text x="848" y="231" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">提前计算参考概率，供KL约束</text>
+<path d="M 353 182 H 424" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 750 182 H 821" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 997 248 V 292 H 636 V 334" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 145 248 V 335" stroke="#526d83" stroke-width="2.2" fill="none" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="35" y="343" width="318" height="157" rx="12" fill="#fcf4e7" stroke="#cfac71" stroke-width="1.5"/>
+<text x="54" y="377" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#805420">强化学习数据</text>
+<text x="54" y="408" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">46,393条RL数据</text>
+<text x="54" y="433" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">加25,086条SFT回放上下文</text>
+<text x="54" y="458" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">共71,479条；答案留在反馈端</text>
+<rect x="432" y="343" width="318" height="157" rx="12" fill="#fcf4e7" stroke="#cfac71" stroke-width="1.5"/>
+<text x="451" y="377" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#805420">采样与反馈</text>
+<text x="451" y="408" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">90%当前策略＋10%均匀探索</text>
+<text x="451" y="433" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">每题有放回抽16个候选动作</text>
+<text x="451" y="458" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">将每次动作与隐藏结果比对</text>
+<text x="451" y="483" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">得到0或1反馈</text>
+<rect x="829" y="343" width="335" height="157" rx="12" fill="#eaf5f0" stroke="#81b19a" stroke-width="1.5"/>
+<text x="848" y="377" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#246449">更新模型</text>
+<text x="848" y="408" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">可解析项直接计算</text>
+<text x="848" y="433" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">反馈项用重要性校正与留一基线</text>
+<text x="848" y="458" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">加入冻结SFT参考的KL约束</text>
+<text x="848" y="483" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" font-weight="400" fill="#254355">导出主干、集合决策头与配置</text>
+<path d="M 353 418 H 424" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<path d="M 750 418 H 821" stroke="#526d83" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+<text x="40" y="554" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="19" font-weight="400" fill="#254355">虚线表示从SFT上下文中固定抽取25%用于回放；回放样本也用强化学习目标更新。</text>
+<text x="40" y="590" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" font-weight="400" fill="#567480">依据作者训练指南、SFT与RL配置及反馈估计器绘制。</text>
+</svg>

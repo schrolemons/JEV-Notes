@@ -1,0 +1,251 @@
+﻿目录模块或快照顺位,项目名或案例标识,场景标签或专题类型,项目形态、案例状态与原语或技术标记,站内定位,原始外链
+首页场景,客户支持,客户支持,场景入口,https://jevai.dev/zh-Hans/#case-support,https://github.com/rajivkuriakose/typesafe-jev-examples
+首页场景,推荐与排序,推荐与排序,场景入口,https://jevai.dev/zh-Hans/#case-recommendations,https://github.com/superagents-lab/jev-search
+首页场景,Agent 工作流,Agent 工作流,场景入口,https://jevai.dev/zh-Hans/#case-agents,https://github.com/gargpratyush/jev-router
+首页场景,内容安全,内容安全,场景入口,https://jevai.dev/zh-Hans/#case-safety,https://github.com/leepokai/jev-guard
+首页场景,游戏与模拟,游戏与模拟,场景入口,https://jevai.dev/zh-Hans/#case-games,https://github.com/AbdelStark/heist-one
+首页场景,个人自动化,个人自动化,场景入口,https://jevai.dev/zh-Hans/#case-personal,https://github.com/AboveColin/HA-Jev
+案例库,voice-browser,智能体与自动化、个人工具、SDK 与示例,"教程 / Choice,Noul",https://jevai.dev/zh-Hans/user-cases/#case-voice-browser,https://www.youtube.com/watch?v=Nq_lu5QT-fI&t=359s
+案例库,three-apps-tutorial,SDK 与示例、智能体与自动化、客户支持,"教程 / Choice,Score,Noul",https://jevai.dev/zh-Hans/user-cases/#case-three-apps-tutorial,https://www.youtube.com/watch?v=o1CogAtWdBk
+案例库,typesafe-interview,SDK 与示例、游戏,"教程 / Choice,Score,Noul",https://jevai.dev/zh-Hans/user-cases/#case-typesafe-interview,https://www.youtube.com/watch?v=QkPnAoHBXwo
+案例库,editorial-quality-review,评测与基准测试、安全防护,"已上线功能 / Score,Noul",https://jevai.dev/zh-Hans/user-cases/#case-editorial-quality-review,https://x.com/frederikhermann/status/2105428822845956545
+案例库,pok-agent-screen-actions,智能体与自动化、个人工具、工程,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-pok-agent-screen-actions,https://x.com/AceKorneya/status/2105420655302975880
+案例库,goose-agent-skill,SDK 与示例、智能体与自动化、工程,"教程 / Choice,Score,Noul",https://jevai.dev/zh-Hans/user-cases/#case-goose-agent-skill,https://x.com/goose_oss/status/2105440832354693609
+案例库,openmuse-source-cards,搜索与排序、智能体与自动化,"原型 / Noul,Choice",https://jevai.dev/zh-Hans/user-cases/#case-openmuse-source-cards,https://x.com/CopilotKit/status/2105453484791525553
+案例库,app-qa-checks,工程、评测与基准测试,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-app-qa-checks,https://x.com/mathias_gilson/status/2104727942995857432
+案例库,seo-url-triage,搜索与排序、工程,教程 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-seo-url-triage,https://x.com/OkaTakuma1/status/2104888925001339206
+案例库,slopone-maintainability,工程、评测与基准测试,"原型 / Score,Noul",https://jevai.dev/zh-Hans/user-cases/#case-slopone-maintainability,https://x.com/qltysh/status/2104947053776564544
+案例库,traceroot-trace-judge,评测与基准测试、工程、智能体与自动化,"已上线功能 / Noul,Choice",https://jevai.dev/zh-Hans/user-cases/#case-traceroot-trace-judge,https://x.com/TracerootAI/status/2107184047764247009
+案例库,openrouter-armor,安全防护、智能体与自动化,"已上线功能 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-openrouter-armor,https://x.com/OpenRouter/status/2110838205654470840
+案例库,audio-action-selection,智能体与自动化、沟通与消息、个人工具,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-audio-action-selection,https://x.com/CaineArdayfio/status/2110523541376667657
+案例库,pr-lens-architecture,工程、智能体与自动化,"原型 / Choice,Noul",https://jevai.dev/zh-Hans/user-cases/#case-pr-lens-architecture,https://x.com/OhansEmmanuel/status/2111133240136462527
+案例库,visual-e2e-assertions,工程、评测与基准测试,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-visual-e2e-assertions,https://x.com/o_kwasniewski/status/2110729922616475989
+案例库,papers-with-code-linking,搜索与排序、工程,"已上线功能 / Noul,Choice",https://jevai.dev/zh-Hans/user-cases/#case-papers-with-code-linking,https://x.com/NielsRogge/status/2113612849389920589
+案例库,cross-agent-memory-filter,智能体与自动化、工程,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-cross-agent-memory-filter,https://x.com/_avichawla/status/2112862391268688291
+案例库,city-npc-decisions,游戏、智能体与自动化,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-city-npc-decisions,https://x.com/crislenta/status/2112777302794993672
+案例库,system-one-computer-use,智能体与自动化、个人工具、安全防护,"原型 / Choice,Noul",https://jevai.dev/zh-Hans/user-cases/#case-system-one-computer-use,https://x.com/brainstormity/status/2113741692176355455
+案例库,people-search-ranking,搜索与排序、智能体与自动化,"已上线功能 / Score,Choice",https://jevai.dev/zh-Hans/user-cases/#case-people-search-ranking,https://x.com/treg_ai/status/2114674262179188755
+案例库,audiobook-pronunciation,沟通与消息、个人工具,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-audiobook-pronunciation,https://x.com/NeuralCatAccel/status/2114118173368934462
+案例库,hiroute-turn-boundary,智能体与自动化、工程,原型 / Noul,https://jevai.dev/zh-Hans/user-cases/#case-hiroute-turn-boundary,https://x.com/changanjohn/status/2114160295791010239
+案例库,daily-paper-relevance,搜索与排序、个人工具、智能体与自动化,已上线功能 / Score,https://jevai.dev/zh-Hans/user-cases/#case-daily-paper-relevance,https://x.com/MazuzAsaf/status/2113963801288577359
+案例库,google-adk-routing,SDK 与示例、智能体与自动化、工程,已上线功能 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-google-adk-routing,https://x.com/christopherbaer/status/2114152309332873366
+案例库,qualitative-coding,搜索与排序、评测与基准测试,"已上线功能 / Choice,Score",https://jevai.dev/zh-Hans/user-cases/#case-qualitative-coding,https://x.com/SangyopLee/status/2109633361811812668
+案例库,sana-workday-actions,智能体与自动化、个人工具,已上线功能 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-sana-workday-actions,https://x.com/joelhellermark/status/2110016092366078265
+案例库,deep-research-review-gate,智能体与自动化、搜索与排序、评测与基准测试,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-deep-research-review-gate,https://x.com/Sumanth_077/status/2112560856131404144
+案例库,deterministic-text-to-sql,工程、搜索与排序,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-deterministic-text-to-sql,https://x.com/snaga/status/2114677292958183615
+案例库,streaming-speech-precog,沟通与消息、智能体与自动化、安全防护,"原型 / Choice,Score,Noul",https://jevai.dev/zh-Hans/user-cases/#case-streaming-speech-precog,https://x.com/allietheicon/status/2113317258839953571
+案例库,bruin-inference-assets,工程、客户支持,已上线功能 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-bruin-inference-assets,https://x.com/burakkarakann/status/2113272458727891388
+案例库,skill-typeahead,工程、智能体与自动化,"已上线功能 / Choice,Score",https://jevai.dev/zh-Hans/user-cases/#case-skill-typeahead,https://x.com/dani_avila7/status/2108276005886705818
+案例库,iphone-game-qa-actions,游戏、工程、评测与基准测试,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-iphone-game-qa-actions,https://x.com/happyjoejiang/status/2112435156359524459
+案例库,local-ppe-inspection,安全防护、评测与基准测试,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-local-ppe-inspection,https://x.com/mfranz_on/status/2111549118128820719
+案例库,booksaver-browser-use,智能体与自动化、工程,已上线功能 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-booksaver-browser-use,https://x.com/romkagribok/status/2109771575322968099
+案例库,sanity-agent-router,智能体与自动化、工程,已上线功能 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-sanity-agent-router,https://x.com/kmelve/status/2113295590876660007
+案例库,composio-agent-firewall,安全防护、智能体与自动化,"已上线功能 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-composio-agent-firewall,https://x.com/KaranVaidya6/status/2113290621821784557
+案例库,self-improving-vision-harness,智能体与自动化、评测与基准测试、工程,"原型 / Choice,Score",https://jevai.dev/zh-Hans/user-cases/#case-self-improving-vision-harness,https://x.com/openmys/status/2112024812751294954
+案例库,coding-harness-decision-layer,智能体与自动化、工程、安全防护,"教程 / Choice,Noul",https://jevai.dev/zh-Hans/user-cases/#case-coding-harness-decision-layer,https://x.com/Av1dlive/status/2102802621664985241
+案例库,fine-tune-open-decision-model,SDK 与示例、工程、客户支持,教程 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-fine-tune-open-decision-model,https://x.com/nutlope/status/2102881280115249597
+案例库,cloud-run-jev-compatible-endpoint,SDK 与示例、工程、客户支持,"原型 / Noul,Choice,Score",https://jevai.dev/zh-Hans/user-cases/#case-cloud-run-jev-compatible-endpoint,https://x.com/googlegemma/status/2102536894169096357
+案例库,browser-agent-action-selection,智能体与自动化、个人工具,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-browser-agent-action-selection,https://x.com/gregpr07/status/2100411066966749359
+案例库,instant-context-compaction,安全防护、工程、智能体与自动化,"原型 / Score,Noul",https://jevai.dev/zh-Hans/user-cases/#case-instant-context-compaction,https://x.com/tamarajtran/status/2100694549362553153
+案例库,box-incident-routing,智能体与自动化、客户支持,"原型 / Choice,Score",https://jevai.dev/zh-Hans/user-cases/#case-box-incident-routing,https://x.com/levie/status/2101007708044574906
+案例库,secondhand-listing-triage,搜索与排序、智能体与自动化、个人工具,原型 / Noul,https://jevai.dev/zh-Hans/user-cases/#case-secondhand-listing-triage,https://x.com/AlanDaitch/status/2100757989212754085
+案例库,live-slide-selection,个人工具、智能体与自动化,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-live-slide-selection,https://x.com/rinte0321/status/2100749640866165092
+案例库,meeting-state-sensor,客户支持、个人工具,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-meeting-state-sensor,https://x.com/tsuyoshi_osiire/status/2100734646824902713
+案例库,codex-computer-use,智能体与自动化、工程、个人工具,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-codex-computer-use,https://x.com/Saccc_c/status/2100864907046768890
+案例库,brand-news-matching,搜索与排序、工程,"原型 / Choice,Noul",https://jevai.dev/zh-Hans/user-cases/#case-brand-news-matching,https://x.com/SUOHA_AI/status/2101000339948282090
+案例库,gmail-intent-search,搜索与排序、个人工具,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-gmail-intent-search,https://x.com/dabit3/status/2100960281769738433
+案例库,model-router,智能体与自动化、搜索与排序,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-model-router,https://x.com/ephraimduncan/status/2100454070536351824
+案例库,bannerbear-field-mapping,工程、个人工具,已上线功能 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-bannerbear-field-mapping,https://x.com/yongfook/status/2100801037192024478
+案例库,predictive-spreadsheet,工程、个人工具、客户支持,原型 / Score,https://jevai.dev/zh-Hans/user-cases/#case-predictive-spreadsheet,https://x.com/dabit3/status/2100780008193020049
+案例库,content-filter,安全防护、个人工具,已上线功能 / Noul,https://jevai.dev/zh-Hans/user-cases/#case-content-filter,https://x.com/PiPyL_96/status/2102802134723100805
+案例库,network-packet-triage,安全防护、工程,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-network-packet-triage,https://x.com/brainstormity/status/2102156469680431169
+案例库,download-folder-routing,个人工具、工程,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-download-folder-routing,https://x.com/marcelpociot/status/2100906882365788167
+案例库,fraud-email-triage,安全防护、客户支持、智能体与自动化,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-fraud-email-triage,https://x.com/nutlope/status/2100614659690713543
+案例库,batch-email-triage,客户支持、智能体与自动化,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-batch-email-triage,https://x.com/rileybrown/status/2100404532119269426
+案例库,sales-call-qualification,客户支持、工程,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-sales-call-qualification,https://x.com/rahul_nlu/status/2102503045649318315
+案例库,pr-review,工程、安全防护,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-pr-review,https://x.com/redp314/status/2100585126652481915
+案例库,agent-evaluation-judge,工程、SDK 与示例、智能体与自动化,"原型 / Noul,Score",https://jevai.dev/zh-Hans/user-cases/#case-agent-evaluation-judge,https://x.com/LangChain/status/2101454284927959080
+案例库,realtime-level-generation,游戏、工程,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-realtime-level-generation,https://x.com/HugoDuprez/status/2100953089003921543
+案例库,pacman,游戏,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-pacman,https://x.com/ephraimduncan/status/2100524915007144289
+案例库,post-ranking,搜索与排序,"已上线功能 / Score,Choice",https://jevai.dev/zh-Hans/user-cases/#case-post-ranking,https://x.com/robj3d3/status/2100722975645598191
+案例库,competitor-ad-tagging,搜索与排序、工程,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-competitor-ad-tagging,https://x.com/mightyking/status/2100939189869002819
+案例库,instant-generative-ui,智能体与自动化、工程,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-instant-generative-ui,https://x.com/ctatedev/status/2101022101750571357
+案例库,onchain-trading-action,智能体与自动化、工程、评测与基准测试,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-onchain-trading-action,https://x.com/jarrodwatts/status/2100356151468585346
+案例库,postgres-natural-language-filter,搜索与排序、工程,原型 / Noul,https://jevai.dev/zh-Hans/user-cases/#case-postgres-natural-language-filter,https://x.com/iam_zachi/status/2100679300756435135
+案例库,realtime-virtual-try-on,个人工具、智能体与自动化,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-realtime-virtual-try-on,https://x.com/nailthy62/status/2101388186916454439
+案例库,traffic-light-simulation,游戏、评测与基准测试,原型 / Choice,https://jevai.dev/zh-Hans/user-cases/#case-traffic-light-simulation,https://x.com/leojrr/status/2101161666410893328
+项目库第1位,browser-use/jev-ultrafast,智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/browser-use/jev-ultrafast
+项目库第2位,jev-chat/jev-chat-jarvis,沟通与消息、个人工具、智能体与自动化,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jev-chat/jev-chat-jarvis
+项目库第3位,tamaratran/fast-jev-compaction,智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/tamaratran/fast-jev-compaction
+项目库第4位,dzhng/jevgrep,搜索与排序、工程、智能体与自动化,CLI,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/dzhng/jevgrep
+项目库第5位,jarrodwatts/jev-trader,智能体与自动化,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jarrodwatts/jev-trader
+项目库第6位,mode-io/vllm-jev,工程、SDK 与示例,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/mode-io/vllm-jev
+项目库第7位,jev-chat/jev-chat-windows,沟通与消息、个人工具,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jev-chat/jev-chat-windows
+项目库第8位,thruwire/foreman,智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/thruwire/foreman
+项目库第9位,devagrawal09/jev-review,工程、安全防护,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/devagrawal09/jev-review
+项目库第10位,wuyoscar/jev-skill,智能体与自动化、评测与基准测试、SDK 与示例,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/wuyoscar/jev-skill
+项目库第11位,gargpratyush/jev-router,智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/gargpratyush/jev-router
+项目库第12位,jkudish/jev-mcp,SDK 与示例、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jkudish/jev-mcp
+项目库第13位,superagents-lab/jev-search,搜索与排序,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/superagents-lab/jev-search
+项目库第14位,TianyuCodings/JevHarness,智能体与自动化、评测与基准测试、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/TianyuCodings/JevHarness
+项目库第15位,jev-chat/jev-chat-jarvis-mac,沟通与消息、个人工具,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jev-chat/jev-chat-jarvis-mac
+项目库第16位,droidrun/mobile-jev,智能体与自动化,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/droidrun/mobile-jev
+项目库第17位,OmniJev/Flide,SDK 与示例、工程、评测与基准测试,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/OmniJev/Flide
+项目库第18位,kitze/unclutter,个人工具、安全防护,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/kitze/unclutter
+项目库第19位,jkudish/jev-browser,智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jkudish/jev-browser
+项目库第20位,imikerussell/beebots,智能体与自动化、游戏,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/imikerussell/beebots
+项目库第21位,fstandhartinger/jevbench,评测与基准测试、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/fstandhartinger/jevbench
+项目库第22位,sutro-sh/jev-align,工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/sutro-sh/jev-align
+项目库第23位,lakeday-org/perch,工程、安全防护,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/lakeday-org/perch
+项目库第24位,typesafe-ai/typesafe-sdk-python,SDK 与示例,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/typesafe-ai/typesafe-sdk-python
+项目库第25位,typesafe-ai/typesafe-sdk-js,SDK 与示例,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/typesafe-ai/typesafe-sdk-js
+项目库第26位,kitze/skillbox,智能体与自动化、搜索与排序,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/kitze/skillbox
+项目库第27位,Devin-AXIS/jev-dsh-decision,智能体与自动化、工程,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Devin-AXIS/jev-dsh-decision
+项目库第28位,disler/ten-levels-of-jev,SDK 与示例、智能体与自动化、工程,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/disler/ten-levels-of-jev
+项目库第29位,Sheltercosmo/jev4pg,搜索与排序、工程、SDK 与示例,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Sheltercosmo/jev4pg
+项目库第30位,brainstormity/Jev-X-Sentiment-Analysis,沟通与消息、搜索与排序、工程,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/brainstormity/Jev-X-Sentiment-Analysis
+项目库第31位,jmagly/aiwg,智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jmagly/aiwg
+项目库第32位,socai-io/jev-social,搜索与排序、智能体与自动化、沟通与消息,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/socai-io/jev-social
+项目库第33位,luobosibing2/dsh-jev-plugin,智能体与自动化、工程、安全防护,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/luobosibing2/dsh-jev-plugin
+项目库第34位,disler/pi-durable-news-agent,智能体与自动化、搜索与排序、沟通与消息,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/disler/pi-durable-news-agent
+项目库第35位,juspay/neurolink,SDK 与示例、智能体与自动化、工程,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/juspay/neurolink
+项目库第36位,YUTA-fywoo/jev-gui-delegate,工程、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/YUTA-fywoo/jev-gui-delegate
+项目库第37位,aaddrick/building-with-typesafe-jev,工程、SDK 与示例、智能体与自动化,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/aaddrick/building-with-typesafe-jev
+项目库第38位,CTNicholas/jev-workflow-builder,智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/CTNicholas/jev-workflow-builder
+项目库第39位,leepokai/jev-guard,安全防护、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/leepokai/jev-guard
+项目库第40位,uehaj/sys1grep,搜索与排序、工程,CLI,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/uehaj/sys1grep
+项目库第41位,UditAkhourii/quicksilver,工程、智能体与自动化、搜索与排序,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/UditAkhourii/quicksilver
+项目库第42位,Dicklesworthstone/skillranker,智能体与自动化、工程,CLI,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Dicklesworthstone/skillranker
+项目库第43位,christianmat/jev-pokemon,游戏、智能体与自动化,游戏,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/christianmat/jev-pokemon
+项目库第44位,sdras/jev-webmcp-extension,智能体与自动化、工程、SDK 与示例,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/sdras/jev-webmcp-extension
+项目库第45位,savka777/jev-use,智能体与自动化、个人工具,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/savka777/jev-use
+项目库第46位,peterfriese/system-one-foundation-models,SDK 与示例、智能体与自动化,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/peterfriese/system-one-foundation-models
+项目库第47位,openlayer-ai/jevals,评测与基准测试、安全防护、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/openlayer-ai/jevals
+项目库第48位,nassim-arifette/jevgrep,搜索与排序、工程、智能体与自动化,CLI,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/nassim-arifette/jevgrep
+项目库第49位,fazlerocks/jevmail,沟通与消息、个人工具、客户支持,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/fazlerocks/jevmail
+项目库第50位,INDXDev/jevlint,工程、安全防护,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/INDXDev/jevlint
+项目库第51位,AboveColin/HA-Jev,个人工具,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/AboveColin/HA-Jev
+项目库第52位,RayenMlayeh/jevcrawl,搜索与排序、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/RayenMlayeh/jevcrawl
+项目库第53位,JevAgentHarness/JevAgentHarness,智能体与自动化、工程、评测与基准测试,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/JevAgentHarness/JevAgentHarness
+项目库第54位,onlyreadai/onlyread,智能体与自动化、安全防护,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/onlyreadai/onlyread
+项目库第55位,michaelswissa/jevry,智能体与自动化、工程,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/michaelswissa/jevry
+项目库第56位,theNetworkChuck/jev-guide,工程、SDK 与示例、智能体与自动化,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/theNetworkChuck/jev-guide
+项目库第57位,andududu/jeview,工程、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/andududu/jeview
+项目库第58位,spring-ai-community/spring-ai-typesafe,SDK 与示例、工程,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/spring-ai-community/spring-ai-typesafe
+项目库第59位,YIRC99/yanwai,沟通与消息、个人工具,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/YIRC99/yanwai
+项目库第60位,uu889/laya-opencv,工程、评测与基准测试,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/uu889/laya-opencv
+项目库第61位,bodepudimuneendra-netizen/ConsciousDB,搜索与排序、智能体与自动化、工程、评测与基准测试,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/bodepudimuneendra-netizen/ConsciousDB
+项目库第62位,nikuscs/orbs,沟通与消息、智能体与自动化,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/nikuscs/orbs
+项目库第63位,kieranklaassen/truffler,搜索与排序、工程、客户支持,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/kieranklaassen/truffler
+项目库第64位,PyModel/jev-judge-mcp,智能体与自动化、安全防护、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/PyModel/jev-judge-mcp
+项目库第65位,tsale/jevline,安全防护、搜索与排序、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/tsale/jevline
+项目库第66位,mattn/go-jev,SDK 与示例、工程,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/mattn/go-jev
+项目库第67位,shaharia-lab/jev-cli,SDK 与示例、工程、智能体与自动化,CLI,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/shaharia-lab/jev-cli
+项目库第68位,jlowin/vibecheck,SDK 与示例、工程,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jlowin/vibecheck
+项目库第69位,theaiautomators/jev-arena,评测与基准测试、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/theaiautomators/jev-arena
+项目库第70位,cclank/jevclip,沟通与消息、搜索与排序,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/cclank/jevclip
+项目库第71位,Eliot5566/JEV-Paper-Radar,搜索与排序、个人工具、评测与基准测试,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Eliot5566/JEV-Paper-Radar
+项目库第72位,nexibeo/jev-cookbook,SDK 与示例、客户支持、搜索与排序、安全防护、智能体与自动化,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/nexibeo/jev-cookbook
+项目库第73位,madisonrickert/jev-permission-gate,安全防护、智能体与自动化、工程,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/madisonrickert/jev-permission-gate
+项目库第74位,smkrv/jev-calibrate,工程、评测与基准测试、SDK 与示例,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/smkrv/jev-calibrate
+项目库第75位,PromptEngineer48/laya-vs-jev-arena,游戏,游戏,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/PromptEngineer48/laya-vs-jev-arena
+项目库第76位,tshmieldev/sharp,个人工具、安全防护,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/tshmieldev/sharp
+项目库第77位,Jev-Engineering/cookbook,SDK 与示例、工程,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Jev-Engineering/cookbook
+项目库第78位,brianhong-dev/omo-jev-plugin,智能体与自动化、工程、安全防护,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/brianhong-dev/omo-jev-plugin
+项目库第79位,yinhong-zhou/jevdo,智能体与自动化、工程,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/yinhong-zhou/jevdo
+项目库第80位,evoke-build/evoke,智能体与自动化、个人工具、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/evoke-build/evoke
+项目库第81位,bgivenb/flick-computer-use,智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/bgivenb/flick-computer-use
+项目库第82位,harshithsunku/learn-jev-end-to-end,SDK 与示例、智能体与自动化、评测与基准测试、安全防护,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/harshithsunku/learn-jev-end-to-end
+项目库第83位,VizuaraAI/system-one-from-scratch,评测与基准测试、SDK 与示例、工程,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/VizuaraAI/system-one-from-scratch
+项目库第84位,Sivasuthan9/fovea,评测与基准测试、工程、SDK 与示例,Model,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Sivasuthan9/fovea
+项目库第85位,columnar-tech/jevaro,SDK 与示例、工程,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/columnar-tech/jevaro
+项目库第86位,mbzuai-oryx/EO-Jev,评测与基准测试、工程,Model,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/mbzuai-oryx/EO-Jev
+项目库第87位,Ice-Hazymoon/jevwright,工程、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Ice-Hazymoon/jevwright
+项目库第88位,lesnolie/magpie-free-gateways,智能体与自动化、工程、SDK 与示例,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/lesnolie/magpie-free-gateways
+项目库第89位,CharlesFeng0314/JEV_sees,智能体与自动化、工程,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/CharlesFeng0314/JEV_sees
+项目库第90位,JoaquinRuiz/medula,智能体与自动化、工程、安全防护,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/JoaquinRuiz/medula
+项目库第91位,lzq-0529/jev-span,搜索与排序、评测与基准测试、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/lzq-0529/jev-span
+项目库第92位,andrisgauracs/onion-or-not,评测与基准测试,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/andrisgauracs/onion-or-not
+项目库第93位,Valen-Team/JevalKit,评测与基准测试、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Valen-Team/JevalKit
+项目库第94位,arcships/android-use,智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/arcships/android-use
+项目库第95位,Da1daidaidai/EarthJev,评测与基准测试、工程,Model,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Da1daidaidai/EarthJev
+项目库第96位,AbdelStark/heist-one,游戏,游戏,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/AbdelStark/heist-one
+项目库第97位,Enntity/sparkscore,SDK 与示例、评测与基准测试、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Enntity/sparkscore
+项目库第98位,j1s4nn/duomind,智能体与自动化、工程,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/j1s4nn/duomind
+项目库第99位,monotykamary/reflex,智能体与自动化、个人工具、沟通与消息,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/monotykamary/reflex
+项目库第100位,native-bond-lab/Jev-Interaction,沟通与消息、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/native-bond-lab/Jev-Interaction
+项目库第101位,AIAnytime/Jev-Router,智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/AIAnytime/Jev-Router
+项目库第102位,diegoag64/jev-devtools,工程、SDK 与示例,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/diegoag64/jev-devtools
+项目库第103位,openqa-cn/jev-browser,智能体与自动化、工程、评测与基准测试,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/openqa-cn/jev-browser
+项目库第104位,docxology/daf-jev,SDK 与示例、评测与基准测试、工程,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/docxology/daf-jev
+项目库第105位,Endgame-Labs/understudy,SDK 与示例、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Endgame-Labs/understudy
+项目库第106位,Foadsf/jev-for-engineers,工程、SDK 与示例,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Foadsf/jev-for-engineers
+项目库第107位,kitze/pagegrade,评测与基准测试、工程,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/kitze/pagegrade
+项目库第108位,BenCaunt/jev-box-tracking,工程、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/BenCaunt/jev-box-tracking
+项目库第109位,huanxueshengmou/panpan-jd-lens,个人工具、安全防护,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/huanxueshengmou/panpan-jd-lens
+项目库第110位,SaFo-Lab/FlipJev,评测与基准测试、安全防护,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/SaFo-Lab/FlipJev
+项目库第111位,TianyuCodings/S1-Arena,评测与基准测试、工程、智能体与自动化,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/TianyuCodings/S1-Arena
+项目库第112位,reindent/jauvex,智能体与自动化、工程、个人工具,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/reindent/jauvex
+项目库第113位,ziyacivan/jev-mail-filter,沟通与消息、个人工具、安全防护,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/ziyacivan/jev-mail-filter
+项目库第114位,etsabary/system-1-decision-benchmark,评测与基准测试、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/etsabary/system-1-decision-benchmark
+项目库第115位,mdmintz/jev-testing,安全防护、工程,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/mdmintz/jev-testing
+项目库第116位,rawmodels/jevarena,游戏、评测与基准测试,游戏,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/rawmodels/jevarena
+项目库第117位,atvari-eu/opencode-decisions,智能体与自动化、工程,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/atvari-eu/opencode-decisions
+项目库第118位,d0ng231/jev-gtw,安全防护、智能体与自动化、工程,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/d0ng231/jev-gtw
+项目库第119位,isaacbitran/jev-bias-audit,评测与基准测试、安全防护,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/isaacbitran/jev-bias-audit
+项目库第120位,jhochenbaum/rlm-jev,智能体与自动化、搜索与排序、评测与基准测试、SDK 与示例,工具,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/jhochenbaum/rlm-jev
+项目库第121位,mrz1836/go-discern,SDK 与示例、工程,SDK,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/mrz1836/go-discern
+项目库第122位,Pyromind-Dynamics/pi-jev-governor,智能体与自动化、安全防护、工程,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Pyromind-Dynamics/pi-jev-governor
+项目库第123位,rajivkuriakose/typesafe-jev-examples,客户支持、SDK 与示例,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/rajivkuriakose/typesafe-jev-examples
+项目库第124位,Aditi270/decision-models-voice-ai,评测与基准测试、沟通与消息,示例,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/Aditi270/decision-models-voice-ai
+项目库第125位,kaivalpatel6350/jev-docs-agent,智能体与自动化、工程,应用,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/kaivalpatel6350/jev-docs-agent
+项目库第126位,taifoon-io/n8n-nodes-system-one,智能体与自动化、工程、SDK 与示例,集成,https://jevai.dev/zh-Hans/projects/#directory,https://github.com/taifoon-io/n8n-nodes-system-one
+模型专题,Jeeves,社区模型,Qwen3.5-9B + diffusion drafter,https://jevai.dev/zh-Hans/system-one/#model-jeeves,https://github.com/PostHog/jeeves
+模型专题,OpenJev-4B,社区模型,Qwen3.5-4B,https://jevai.dev/zh-Hans/system-one/#model-openjev4b,https://github.com/ejhshen/OpenJev
+模型专题,Bespoke Nimble,社区模型,Qwen3.5-9B,https://jevai.dev/zh-Hans/system-one/#model-nimble,https://github.com/bespokelabsai/nimble
+模型专题,NanoJev,社区模型,Qwen3-0.6B,https://jevai.dev/zh-Hans/system-one/#model-nanojev,https://github.com/TianyuCodings/NanoJev
+模型专题,decider,社区模型,Qwen3.5-2B,https://jevai.dev/zh-Hans/system-one/#model-decider,https://github.com/Mapika/decider
+模型专题,Verdict,社区模型,ModernBERT 151M / Verdict 2.0,https://jevai.dev/zh-Hans/system-one/#model-verdict,https://github.com/Heman10x-NGU/openJev-verdict-2.0
+模型专题,Dohnuts,社区模型,Qwen3.5-0.8B,https://jevai.dev/zh-Hans/system-one/#model-dohnuts,https://github.com/PsiACE/dohnuts
+模型专题,OpenJev,接口实验,DiffusionGemma 26B-A4B,https://jevai.dev/zh-Hans/system-one/#model-openjev,https://github.com/razorback16/openjev
+模型专题,Simple Jev,接口实验,Open-model logits,https://jevai.dev/zh-Hans/system-one/#model-simple,https://github.com/featherless-ai/simple-jev
+模型专题,Rizzo Flow,接口实验,Spark-X2.5-4B,https://jevai.dev/zh-Hans/system-one/#model-rizzo,https://github.com/Rizzo-AI-Academy/rizzo-flow
+模型专题,AnyJev,接口实验,Any causal LLM,https://jevai.dev/zh-Hans/system-one/#model-anyjev,/zh-Hans/anyjev/
+模型专题,AnyJev,接口实验,Any causal LLM,https://jevai.dev/zh-Hans/system-one/#model-anyjev,/zh-Hans/anyjev/
+模型专题,AnyJev,接口实验,Any causal LLM,https://jevai.dev/zh-Hans/system-one/#model-anyjev,https://github.com/nokia-applied-research/AnyJev
+模型专题,local-jev,接口实验,Qwen3.5 / DeBERTa,https://jevai.dev/zh-Hans/system-one/#model-localjev,https://github.com/amithgc/local-jev
+模型专题,AgentJev,社区模型,Qwen3-0.6B,https://jevai.dev/zh-Hans/system-one/#model-agentjev,https://github.com/malevrigns/agent-jev
+模型专题,LLM2Jev,接口实验,Causal LMs / SGLang,https://jevai.dev/zh-Hans/system-one/#model-llm2jev,https://github.com/Yinsongxu/LLM2Jev
+模型专题,Laya,接口实验,Laya / ONNX Runtime,https://jevai.dev/zh-Hans/system-one/#model-laya,https://github.com/receptron/laya
+模型专题,OpenThai System One,社区模型,Qwen3.5-0.8B,https://jevai.dev/zh-Hans/system-one/#model-openthai,https://github.com/iapp-technology/openthai-systemone
+模型专题,Valen,社区模型,Qwen3.5-0.8B / 2B,https://jevai.dev/zh-Hans/system-one/#model-valen,https://github.com/Liuziyu77/Valen
+模型专题,Tev1,社区模型,Qwen3.5-4B,https://jevai.dev/zh-Hans/system-one/#model-tev1,https://github.com/togethercomputer/tev1
+模型专题,Ollaya,接口实验,Open decision models,https://jevai.dev/zh-Hans/system-one/#model-ollaya,https://github.com/ollaya-dev/ollaya
+模型专题,Intern-Decision,社区模型,Qwen3.5-0.8B / 2B / 4B,https://jevai.dev/zh-Hans/system-one/#model-internDecision,https://github.com/InternLM/Intern-Decision
+模型专题,Mica,社区模型,Qwen3.5-4B,https://jevai.dev/zh-Hans/system-one/#model-mica,https://github.com/akivet/Mica-v0.1-4B
+模型专题,Jev-Style,社区模型,Qwen3.5-0.8B / 2B,https://jevai.dev/zh-Hans/system-one/#model-jevStyle,https://github.com/lawrence3699/jev-style
+模型专题,Open-Jev,社区模型,Qwen3.5-2B / 9B · Qwen3.8-27B,https://jevai.dev/zh-Hans/system-one/#model-openJevCommunity,https://github.com/Zefan-Cai/Open-Jev
+模型专题,imajev,社区模型,Qwen3.5-VL 2B / 4B / 9B,https://jevai.dev/zh-Hans/system-one/#model-imajev,https://github.com/mohit67890/imajev
+模型专题,OpenDecider,社区模型,0.6B / 0.8B / 4B decision models,https://jevai.dev/zh-Hans/system-one/#model-openDecider,https://github.com/manjunathshiva/opendecider
+模型专题,jiwo,社区模型,Qwen3.5-0.8B / 4B,https://jevai.dev/zh-Hans/system-one/#model-jiwo,https://github.com/jiwidi/jiwo
+模型专题,SearchJev,社区模型,Qwen3.5-0.8B / 4B,https://jevai.dev/zh-Hans/system-one/#model-searchJev,https://github.com/EvoScientist/SearchJev
+模型专题,cleffa,接口实验,Cloudflare Clef 27B / 9B,https://jevai.dev/zh-Hans/system-one/#model-cleffa,https://github.com/zknpr/cleffa
+模型专题,Phocinae Largha,社区模型,mmBERT 144.3M,https://jevai.dev/zh-Hans/system-one/#model-phocinae,https://github.com/Phocinae/Phocinae-Largha-150M-v1
+模型专题,Laya Decision Engine,社区模型,Multilingual Laya checkpoints,https://jevai.dev/zh-Hans/system-one/#model-layaMain,https://github.com/NandhaKishorM/laya
+模型专题,VegaML,社区模型,Qwen3.5-0.8B / 4B,https://jevai.dev/zh-Hans/system-one/#model-vegaml,https://github.com/NandhaKishorM/vegaml
+模型专题,laya-java,接口实验,Laya / ONNX Runtime Java,https://jevai.dev/zh-Hans/system-one/#model-layaJava,https://github.com/apscot/laya-java
+模型专题,train-jev,社区模型,Qwen3.5-4B / Qwen3.8-27B,https://jevai.dev/zh-Hans/system-one/#model-trainJev,https://github.com/shibing624/train-jev
+模型专题,saihai,社区模型,LLM-jp 4.1 8B / encoder 310M,https://jevai.dev/zh-Hans/system-one/#model-saihai,https://github.com/hotchpotch/saihai
+模型专题,Callosum,接口实验,Any llama.cpp GGUF,https://jevai.dev/zh-Hans/system-one/#model-callosum,https://github.com/peculiar-ragdoll/callosum
+模型专题,OpenVisualJev,社区模型,Qwen3-VL-4B,https://jevai.dev/zh-Hans/system-one/#model-openVisualJev,https://github.com/jin-s13/OpenVisualJev
+模型专题,BitSOne-s1,社区模型,BitNet b1.58 2B,https://jevai.dev/zh-Hans/system-one/#model-bitSOne,https://github.com/henrythdu/BitSOne
+模型专题,decision-toolkit,接口实验,Open ONNX decision models,https://jevai.dev/zh-Hans/system-one/#model-decisionToolkit,https://github.com/gia-uh/decision-toolkit
+模型专题,Fovea,社区模型,Qwen3-VL-4B,https://jevai.dev/zh-Hans/system-one/#model-fovea,https://github.com/Sivasuthan9/fovea
+模型专题,Flide,接口实验,Open decision model families,https://jevai.dev/zh-Hans/system-one/#model-flide,https://github.com/OmniJev/Flide
+模型专题,Skejja,社区模型,Multilingual encoder 57M / ONNX,https://jevai.dev/zh-Hans/system-one/#model-skejja,https://github.com/vincyberx/skejja
+模型专题,OpenChoice-9B,社区模型,Qwen3.5-9B LoRA / GGUF,https://jevai.dev/zh-Hans/system-one/#model-openChoice,https://github.com/lutr0/openchoice
+模型专题,EO-Jev,社区模型,Qwen3.5-9B / d3-flash,https://jevai.dev/zh-Hans/system-one/#model-eoJev,https://github.com/mbzuai-oryx/EO-Jev
+模型专题,EarthJev,社区模型,Qwen3.5-9B / Qwen3-VL-8B,https://jevai.dev/zh-Hans/system-one/#model-earthJev,https://github.com/Da1daidaidai/EarthJev
+模型专题,SparkScore,接口实验,d3-ultra 27B / NVIDIA DGX Spark,https://jevai.dev/zh-Hans/system-one/#model-sparkScore,https://github.com/Enntity/sparkscore
+模型专题,Understudy,接口实验,CPU proxy / learned narrow models,https://jevai.dev/zh-Hans/system-one/#model-understudy,https://github.com/Endgame-Labs/understudy
+模型专题,System One from Scratch,社区模型,CLM-8B,https://jevai.dev/zh-Hans/system-one/#model-systemOneScratch,https://github.com/VizuaraAI/system-one-from-scratch

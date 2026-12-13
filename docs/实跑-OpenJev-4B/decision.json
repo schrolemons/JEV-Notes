@@ -1,0 +1,27 @@
+{
+  "state": "The customer made one card purchase at a familiar merchant. Their bank statement has two posted charges for the same amount and order number.",
+  "questions": {
+    "route": {
+      "type": "choice",
+      "instructions": "Which team should investigate?",
+      "criteria": {
+        "duplicate_payment": "One purchase appears as two charges.",
+        "unrecognized_payment": "The customer does not recognize the merchant or purchase.",
+        "card_delivery": "A physical card has not arrived."
+      }
+    },
+    "merchant_recognized": {
+      "type": "noul",
+      "instructions": "Does the customer recognize the merchant?"
+    },
+    "duplicate_evidence": {
+      "type": "score",
+      "instructions": "How strong is the evidence that the posted charges represent a duplicated payment?",
+      "criteria": [
+        "No evidence of a duplicate payment.",
+        "Possible duplicate without corroborating identifiers.",
+        "Two posted charges match the amount and order number for one purchase."
+      ]
+    }
+  }
+}
